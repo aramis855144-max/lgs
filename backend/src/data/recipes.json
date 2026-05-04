@@ -1,0 +1,68 @@
+[
+  {
+    "id": "r1",
+    "title": "Avokadolu Yumurta Tost",
+    "category": "Sağlıklı",
+    "mealType": "kahvaltı",
+    "ingredients": ["tam buğday ekmeği", "yumurta", "avokado", "zeytinyağı", "tuz", "karabiber"],
+    "steps": ["Ekmeği kızartın.", "Yumurtayı haşlayın ve dilimleyin.", "Avokadoyu ezip baharatlarla karıştırın.", "Ekmek üzerine avokado ve yumurtayı yerleştirin."],
+    "prepTime": 15,
+    "calories": 320,
+    "youtubeUrl": "https://www.youtube.com/embed/4aZr5hZXP_s"
+  },
+  {
+    "id": "r2",
+    "title": "Tavuklu Sebze Bowl",
+    "category": "Dengeli",
+    "mealType": "öğle",
+    "ingredients": ["tavuk göğsü", "kinoa", "brokoli", "havuç", "zeytinyağı", "limon", "tuz"],
+    "steps": ["Kinoayı haşlayın.", "Tavuğu ızgarada pişirin.", "Sebzeleri buharda yumuşatın.", "Hepsini kasede birleştirip limon ile servis edin."],
+    "prepTime": 30,
+    "calories": 480,
+    "youtubeUrl": "https://www.youtube.com/embed/nlYQdM4R3s4"
+  },
+  {
+    "id": "r3",
+    "title": "Fırında Somon ve Patates",
+    "category": "Lezzetli",
+    "mealType": "akşam",
+    "ingredients": ["somon", "patates", "sarımsak", "zeytinyağı", "biberiye", "tuz", "karabiber"],
+    "steps": ["Fırını 200 dereceye ısıtın.", "Patatesleri dilimleyin, yağ ve baharatla harmanlayın.", "Somonu sarımsak ve yağla marine edin.", "Hepsini tepside 20 dakika pişirin."],
+    "prepTime": 35,
+    "calories": 620,
+    "youtubeUrl": "https://www.youtube.com/embed/5Pf4fQfPDrg"
+  },
+  {
+    "id": "r4",
+    "title": "Mercimek Çorbası",
+    "category": "Sağlıklı",
+    "mealType": "öğle",
+    "ingredients": ["kırmızı mercimek", "soğan", "havuç", "salça", "su", "tuz", "kimyon"],
+    "steps": ["Soğanı kavurun.", "Havuç, salça ve mercimeği ekleyin.", "Suyu ekleyip yumuşayana kadar pişirin.", "Blenderdan geçirip baharat ekleyin."],
+    "prepTime": 25,
+    "calories": 260,
+    "youtubeUrl": "https://www.youtube.com/embed/tb2-YVVeQ5I"
+  },
+  {
+    "id": "r5",
+    "title": "Yoğurtlu Tavuklu Makarna",
+    "category": "Lezzetli",
+    "mealType": "akşam",
+    "ingredients": ["makarna", "tavuk", "yoğurt", "sarımsak", "zeytinyağı", "tuz", "pul biber"],
+    "steps": ["Makarnayı haşlayın.", "Tavuğu küp doğrayıp soteleyin.", "Yoğurt ve sarımsağı karıştırın.", "Makarnayı tavuk ve yoğurt sosu ile birleştirin."],
+    "prepTime": 20,
+    "calories": 540,
+    "youtubeUrl": "https://www.youtube.com/embed/TQ8w6mW4fVY"
+  },
+  {
+    "id": "r6",
+    "title": "Sebzeli Omlet",
+    "category": "Dengeli",
+    "mealType": "kahvaltı",
+    "ingredients": ["yumurta", "ıspanak", "biber", "domates", "peynir", "zeytinyağı", "tuz"],
+    "steps": ["Sebzeleri doğrayıp tavada soteleyin.", "Çırpılmış yumurtayı ekleyin.", "Peyniri serpip kısık ateşte pişirin.", "Sıcak servis edin."],
+    "prepTime": 12,
+    "calories": 350,
+    "youtubeUrl": "https://www.youtube.com/embed/Kw1Q8B4y7x8"
+  }
+]
